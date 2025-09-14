@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <title>Frontend Mentor | Order summary card</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(images/pattern-background-desktop.svg);
+        background-color: hsl(225, 100%, 94%);
+        background-repeat: no-repeat;
+        min-height: 100vh;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        border-radius: 20px;
+        width: 400px;
+        flex-direction: column;
+        text-align: center;
+      }
+      .photo {
+        width: 100%;
+        height: 250px;
+        border-radius: 10px 10px 0px 0px;
+      }
+      .carobka {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: hsl(225, 100%, 94%);
+        flex-direction: row;
+        width: 330px;
+        height: 60px;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .button {
+        border-radius: 10px;
+        width: 365px;
+        height: 50px;
+        margin-top: 30px;
+      }
+      .button:hover {
+        background-color: hsl(245, 75%, 52%);
+      }
+      /* .icon {
+        margin-right: 110px;
+      }
+      .wright {
+        margin-right: 50px;
+      }
+      .text {
+        margin-left: 40px;
+      } */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img class="photo" src="images/illustration-hero.svg" alt="photo" />
+      <h2>Order Summary</h2>
+      <p>
+        You can now listen to millions of songs, audiobooks, and podcasts on any
+        device anywhere you like!
+      </p>
+      <div class="carobka">
+        <img class="icon" src="images/icon-music.svg" alt="icon" />
+        <p class="text">
+          <b>Annual plan</b><br />
+          $59.99/year
+        </p>
+        <a
+          class="Change"
+          href="https://www.frontendmentor.io/pro?ref=style-guide"
+          >Change</a
+        >
+      </div>
+      <button class="button">Proceed to Payment</button>
+      <p class="cancel">Cancel Order</p>
+    </div>
+  </body>
+</html>
